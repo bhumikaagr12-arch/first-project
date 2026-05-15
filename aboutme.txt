@@ -1,3 +1,4 @@
 Hi, I'm Bhumika.
 I'm starting my development journey.
 Interested in Java, Web Development and Cyber Security.
+I completed my Day 1 setup successfully.
